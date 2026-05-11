@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracker</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel">
+      <h1>Tracker</h1>
+      <form id="login-form" class="toolbar">
+        <input id="username" name="username" autocomplete="username" placeholder="Username" value="admin">
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Password" value="admin">
+        <button type="submit">Login</button>
+        <button id="logout" type="button">Logout</button>
+      </form>
+      <p id="status" class="status">Not signed in</p>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <h2>Active Peers</h2>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Peer</th>
+            <th>Address</th>
+            <th>Status</th>
+            <th>Last Seen</th>
+            <th>Checked</th>
+          </tr>
+        </thead>
+        <tbody id="peers"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/js/tracker.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peer Chat</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="shell grid">
+    <section class="panel">
+      <div class="toolbar">
+        <h1 id="peer-title">Peer</h1>
+      </div>
+      <p id="peer-meta" class="status"></p>
+      <form id="login-form" class="stack">
+        <input id="username" name="username" autocomplete="username" placeholder="Username">
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Password" value="password">
+        <div class="toolbar">
+          <button type="submit">Login</button>
+          <button id="logout" type="button">Logout</button>
+        </div>
+      </form>
+      <p id="auth-status" class="status">Not logged in</p>
+      <div class="toolbar">
+        <h2>Active peers</h2>
+      </div>
+      <div id="active-peers" class="list"></div>
+    </section>
+
+    <section class="panel chat">
+      <div class="toolbar">
+        <h2>Messages</h2>
+      </div>
+      <div id="messages" class="messages"></div>
+      <form id="send-form" class="sendbar">
+        <input id="message" autocomplete="off" placeholder="Message">
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <script src="/js/peer.js"></script>
+</body>
+</html>
